@@ -4,7 +4,7 @@ A small free app for your car screen while you're parked. It works through Andro
 
 ![Home screen](home.png)
 
-**[Download the latest version](../../releases/latest)**
+## [⬇ Download Venue OS 1.0.2](https://github.com/TrolledXD/venue-os/raw/main/VenueOS.apk)
 
 ## What it does
 
@@ -29,7 +29,7 @@ It doesn't work with iPhone or CarPlay.
 
 ## Install
 
-1. On your phone, download the `.apk` file from [Releases](../../releases/latest) and open it.
+1. On your phone, [download VenueOS.apk](https://github.com/TrolledXD/venue-os/raw/main/VenueOS.apk) and open it.
 2. Your phone will warn you, because the app isn't from the Play Store. If you're happy to go ahead, choose to install it anyway.
 3. Open Android Auto's settings, tap **Version**, then tap **Version and permission info** 10 times to turn on developer mode.
 4. Tap the three dots at the top, then **Developer settings**, and turn on **Unknown sources**.
