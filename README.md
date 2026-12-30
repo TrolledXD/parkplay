@@ -4,12 +4,13 @@ A small free app for your car screen while you're parked. It works through Andro
 
 ![Home screen](home.png)
 
-## [⬇ Download Venue OS 1.0.2](https://github.com/TrolledXD/venue-os/raw/main/VenueOS.apk)
+## [⬇ Download Venue OS 1.0.3](https://github.com/TrolledXD/venue-os/raw/main/VenueOS.apk)
 
 ## What it does
 
 - 52 small games: 28 for one player, 18 for two, 6 for a full car
-- Opens YouTube, Twitch and any website you add
+- Opens YouTube, Twitch and any website you add, with free video sites like Tubi and Pluto TV one tap away
+- Can switch any site to its desktop version
 - Stops websites from opening pop-ups or sending you somewhere else
 - Shows your phone's screen in the car
 - Sends a link from your phone to the car
