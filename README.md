@@ -4,12 +4,13 @@ A small free app for your car screen while you're parked. It works through Andro
 
 ![Home screen](home.png)
 
-## [⬇ Download Venue OS 1.0.5](https://github.com/TrolledXD/venue-os/raw/main/VenueOS.apk)
+## [⬇ Download Venue OS 1.1](https://github.com/TrolledXD/venue-os/raw/main/VenueOS.apk)
 
 ## What it does
 
 - 52 small games: 28 for one player, 18 for two, 6 for a full car
-- Opens YouTube, Twitch and any website you add, with free video sites like Tubi and Pluto TV one tap away
+- Opens YouTube, Twitch, Netflix, Crunchyroll, Tubi, Pluto TV, Plex and any website you add
+- Tap **Edit** to remove icons, or **Add** to put more on
 - Can switch any site to its desktop version
 - Stops websites from opening pop-ups or sending you somewhere else
 - Shows your phone's screen in the car
@@ -43,7 +44,7 @@ It doesn't work with iPhone or CarPlay.
 - To update, download the new version and install it over the old one. Your sites stay.
 - Before deleting the app, tap **Save a copy** on the phone screen. **Bring back** loads your sites again.
 - Your sites and history stay on your phone, and in your phone's Google backup if you have that turned on. Website logins aren't backed up. To find a site's logo, the app asks that site and Google.
-- Paid video services may not play. Some only allow video in their own app.
+- Paid video services may not play. Netflix often refuses to, and some only allow video in their own app.
 - It was made with the help of Claude, an AI. If something breaks, open an issue and say which phone and car you have.
 
-Not connected to Google, YouTube, Twitch or Hyundai.
+Not connected to Google, YouTube, Twitch, Netflix, Hyundai or any of the other sites it opens.
