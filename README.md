@@ -4,7 +4,7 @@ A small free app for your car screen while you're parked. It works through Andro
 
 ![Home screen](home.png)
 
-## [⬇ Download Venue OS 1.0.3](https://github.com/TrolledXD/venue-os/raw/main/VenueOS.apk)
+## [⬇ Download Venue OS 1.0.4](https://github.com/TrolledXD/venue-os/raw/main/VenueOS.apk)
 
 ## What it does
 
@@ -40,7 +40,9 @@ It doesn't work with iPhone or CarPlay.
 ## Good to know
 
 - It only works while parked. Android Auto closes it when you drive.
-- Your sites and history stay on your phone. To find a site's logo, the app asks that site and Google.
+- To update, download the new version and install it over the old one. Your sites stay.
+- Before deleting the app, tap **Save a copy** on the phone screen. **Bring back** loads your sites again.
+- Your sites and history stay on your phone, and in your phone's Google backup if you have that turned on. Website logins aren't backed up. To find a site's logo, the app asks that site and Google.
 - Paid video services may not play. Some only allow video in their own app.
 - It was made with the help of Claude, an AI. If something breaks, open an issue and say which phone and car you have.
 
