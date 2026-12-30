@@ -4,7 +4,7 @@ A small free app for your car screen while you're parked. It works through Andro
 
 ![Home screen](home.png)
 
-## [⬇ Download Venue OS 1.0.4](https://github.com/TrolledXD/venue-os/raw/main/VenueOS.apk)
+## [⬇ Download Venue OS 1.0.5](https://github.com/TrolledXD/venue-os/raw/main/VenueOS.apk)
 
 ## What it does
 
